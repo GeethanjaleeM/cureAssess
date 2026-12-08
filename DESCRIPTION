@@ -21,8 +21,8 @@ Authors@R: c(
       family = "Selukar",
       role = "aut",
       email = "Subodh.Selukar@STJUDE.ORG"
-)
-)
+    )
+    )
 Description: Assesses whether cure models are appropriate for right-censored
     survival data, where a fraction of subjects may never experience the event
     of interest. Implements a two-stage workflow combining Kaplan-Meier
