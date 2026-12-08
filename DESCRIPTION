@@ -7,14 +7,21 @@ Authors@R: c(
       given = "Geethanjalee",
       family = "Mudunkotuwa",
       role = c("aut", "cre", "cph"),
-      email = "geethanjaleem@gmail.com"
+      email = "geethanjaleem@gmail.com",
+      comment = c(ORCID = "0009-0008-8983-6811")
     ),
     person(
       given = "Durbadal",
       family = "Ghosh",
       role = "aut",
       email = "reevu7@gmail.com"
-    ))
+    ),
+    person(
+      given = "Subodh",
+      family = "Selukar",
+      role = "aut",
+      email = "Subodh.Selukar@STJUDE.ORG"
+)
 Description: Assesses whether cure models are appropriate for right-censored
     survival data, where a fraction of subjects may never experience the event
     of interest. Implements a two-stage workflow combining Kaplan-Meier
